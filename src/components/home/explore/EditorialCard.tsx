@@ -11,8 +11,8 @@ interface Props {
 }
 
 const heightMap = {
-  small: "h-[260px]",
-  medium: "h-[350px]",
+  small: "h-[325px]",
+  medium: "h-[385px]",
   large: "h-[440px]",
 };
 
