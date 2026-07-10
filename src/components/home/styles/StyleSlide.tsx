@@ -12,13 +12,13 @@ export default function StyleSlide({ style }: Props) {
       className="overflow-hidden rounded-[40px]"
       style={{ backgroundColor: style.accent }}
     >
-      <div className="grid lg:grid-cols-2 items-center gap-16 p-14">
+      <div className="grid lg:grid-cols-2 items-center gap-16 p-10">
 
         {/* Image */}
 
         <div className="flex justify-center">
 
-          <div className="relative w-[332px] h-[499px] mx-auto rounded-3xl overflow-hidden bg-white">
+          <div className="relative w-[300px] h-[450px] mx-auto rounded-3xl overflow-hidden bg-white">
             <Image
                src={style.image}
                alt={style.title}
@@ -37,7 +37,7 @@ export default function StyleSlide({ style }: Props) {
             Discover
           </p>
 
-          <h2 className="text-6xl font-serif mt-5">
+          <h2 className="text-5xl font-serif mt-5">
             {style.title}
           </h2>
 

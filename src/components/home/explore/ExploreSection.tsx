@@ -18,13 +18,10 @@ export default function ExploreSection() {
         );
 
   return (
-    <section className="max-w-[1650px] mx-auto px-8 py-24">
+    <section className="max-w-[1650px] mx-auto px-8 pb-15">
       {/* Header */}
       <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-8">
         <div>
-          <p className="uppercase tracking-[0.35em] text-sm text-neutral-500">
-            Discover
-          </p>
 
           <h2 className="mt-4 text-5xl md:text-6xl font-serif text-neutral-900">
             Explore Looks
