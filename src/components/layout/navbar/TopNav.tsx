@@ -3,7 +3,8 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Heart, ShoppingBag, User } from "lucide-react";
-import SearchBar from "../ui/SearchBar";
+import SearchBar from "./SearchBar";
+import { AdaaMark } from "@/components/common";
 
 const links = [
   "Women",
@@ -13,7 +14,14 @@ const links = [
   "Sale",
 ];
 
-export default function TopNav() {
+
+interface Props {
+  onOpenAI: () => void;
+}
+
+export default function TopNav({
+  onOpenAI,
+}: Props) {
   return (
     <div className="flex h-[72px] items-center justify-between">
 
@@ -45,6 +53,14 @@ export default function TopNav() {
       {/* Search */}
 
       <SearchBar />
+
+      <button
+  onClick={onOpenAI}
+  className="flex items-center gap-2 rounded-full bg-black px-5 py-3 text-white transition hover:bg-neutral-800"
+>
+  <AdaaMark />
+  <span>Ask Adaa</span>
+</button>
 
       {/* Icons */}
 
